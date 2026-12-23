@@ -1,4 +1,4 @@
-package ma.est.hotelservices.service;
+package ma.est.hotelservices;
 
 import ma.est.hotelservices.modele.Chambre;
 import ma.est.hotelservices.modele.Demande;
